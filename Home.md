@@ -1,1 +1,1 @@
-Welcome to the Chemcremental-JS wiki!
+How to play: click button and number goes up
